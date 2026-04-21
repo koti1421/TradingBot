@@ -1,0 +1,290 @@
+.indicators-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.indicator-group {
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.indicator-group-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.indicator-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 13px;
+}
+
+.indicator-label {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.indicator-value {
+  font-weight: 600;
+  font-family: 'Inter', monospace;
+}
+
+.indicator-signal {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 8px;
+}
+
+.indicator-signal.bullish {
+  color: var(--green);
+  background: var(--green-bg);
+}
+
+.indicator-signal.bearish {
+  color: var(--red);
+  background: var(--red-bg);
+}
+
+.indicator-signal.neutral {
+  color: var(--yellow);
+  background: var(--yellow-bg);
+}
+
+/* Trend Badge */
+.trend-badge-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.trend-direction {
+  font-size: 14px;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 8px;
+  text-transform: uppercase;
+}
+
+.trend-direction.uptrend {
+  color: var(--green);
+  background: var(--green-bg);
+  border: 1px solid var(--green);
+}
+
+.trend-direction.downtrend {
+  color: var(--red);
+  background: var(--red-bg);
+  border: 1px solid var(--red);
+}
+
+.trend-direction.sideways {
+  color: var(--yellow);
+  background: var(--yellow-bg);
+  border: 1px solid var(--yellow);
+}
+
+.trend-strength {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.trend-crossover {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.trend-crossover.golden_cross {
+  color: var(--green);
+  background: var(--green-bg);
+}
+
+.trend-crossover.death_cross {
+  color: var(--red);
+  background: var(--red-bg);
+}
+
+/* Signal Card */
+.signal-card {
+  text-align: center;
+  padding: 24px;
+}
+
+.signal-main {
+  margin-bottom: 20px;
+}
+
+.signal-type {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.signal-type.BUY { color: var(--green); }
+.signal-type.SELL { color: var(--red); }
+.signal-type.HOLD { color: var(--yellow); }
+
+.signal-confidence {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 8px 0;
+}
+
+.signal-confidence-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.signal-breakdown {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.breakdown-item {
+  text-align: center;
+  padding: 8px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.breakdown-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.breakdown-score {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Support/Resistance */
+.sr-levels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.sr-group h4 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.sr-group.support h4 { color: var(--green); }
+.sr-group.resistance h4 { color: var(--red); }
+
+.sr-level {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  margin-bottom: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Bot Recommendation */
+.recommendation-card {
+  padding: 24px;
+}
+
+.recommendation-summary {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  padding: 16px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  border-left: 4px solid var(--accent);
+}
+
+/* Stock Quote */
+.quote-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.quote-info h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.quote-name {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.quote-price-section {
+  text-align: right;
+}
+
+.quote-price {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.quote-change {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.quote-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.quote-detail-item {
+  padding: 10px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.quote-detail-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.quote-detail-value {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .indicators-grid { grid-template-columns: 1fr; }
+  .signal-breakdown { grid-template-columns: repeat(3, 1fr); }
+  .quote-details { grid-template-columns: repeat(2, 1fr); }
+}
